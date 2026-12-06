@@ -1,1 +1,313 @@
-IyBSZWxpZWQgb246DQojICAgaHR0cHM6Ly9naXRodWIuY29tL2FsdmluLXlhbmc2OC9Nb3ZpZS1SZWNvbW1lbmRlcg0KIyAgIGh0dHBzOi8vZ2l0aHViLmNvbS9zdGVmYW53aWxoZWxtL1NoaW55UmF0aW5nSW5wdXQNCiAgDQoNCiMgaW5zdGFsbC5wYWNrYWdlcygiZGV2dG9vbHMiKQ0KbGlicmFyeShkZXZ0b29scykNCiMgZGV2dG9vbHM6Omluc3RhbGxfZ2l0aHViKCJzdGVmYW53aWxoZWxtL1NoaW55UmF0aW5nSW5wdXQiKQ0KDQpsaWJyYXJ5KHNoaW55KQ0KbGlicmFyeShzaGlueWRhc2hib2FyZCkNCmxpYnJhcnkocmVjb21tZW5kZXJsYWIpDQpsaWJyYXJ5KGRhdGEudGFibGUpDQpsaWJyYXJ5KFNoaW55UmF0aW5nSW5wdXQpDQpsaWJyYXJ5KHNoaW55anMpDQoNCnNvdXJjZSgnZnVuY3Rpb25zL2hlbHBlcnMuUicpDQoNCiMjIyMjIyMjIyMjIyMjIyMNCiMjIHVpDQojIyMjIyMjIyMjIyMjIyMjDQoNCnVpID0gZGFzaGJvYXJkUGFnZSgNCiAgICBza2luID0gImJsdWUiLA0KICAgIGRhc2hib2FyZEhlYWRlcih0aXRsZSA9ICJNb3ZpZSBSZWNvbW1lbmRlciIpLA0KICAgIGRhc2hib2FyZFNpZGViYXIoDQogICAgICBzaWRlYmFyTWVudSgNCiAgICAgICAgaWQgPSAidGFicyIsDQogICAgICAgIG1lbnVJdGVtKCJCeSBHZW5yZSIsIHRhYk5hbWUgPSAiZ2VucmUiLCBpY29uID0gaWNvbigiZGFzaGJvYXJkIikpLA0KICAgICAgICBtZW51SXRlbSgiQnkgUmF0aW5nIiwgaWNvbiA9IGljb24oImRhc2hib2FyZCIpLCB0YWJOYW1lID0gInJhdGluZyIpDQogICAgICApDQogICAgKSwNCiAgICBkYXNoYm9hcmRCb2R5KGluY2x1ZEVDU1MoImNzcy9tb3ZpZXMuY3NzIiksDQogICAgICAgICAgICAgICAgICB0YWJJdGVtcygNCiAgICAgICAgICAgICAgICAgICAgdGFiSXRlbSgNCiAgICAgICAgICAgICAgICAgICAgICB0YWJOYW1lID0gImdlbnJlIiwNCiAgICAgICAgICAgICAgICAgICAgICBmbHVpZFJvdygNCiAgICAgICAgICAgICAgICAgICAgICAgIGJveCh3aWR0aCA9IDEyLCB0aXRsZSA9ICJTdGVwIDE6IFNlbGVjdCBZb3VyIEZhdm9yaXRlIEdlbnJlIiwgc3RhdHVzID0gImluZm8iLCBzb2xpZEhlYWRlciA9IFRSVUUsIGNvbGxhcHNpYmxlID0gVFJVRSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBkaXYoY2xhc3MgPSAiZ2VucmVpdGVtcyIsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVpT3V0cHV0KCdnZW5yZXNfZHJvcGRvd24nKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgICApLA0KICAgICAgICAgICAgICAgICAgICAgIGZsdWlkUm93KA0KICAgICAgICAgICAgICAgICAgICAgICAgdXNlU2hpbnlqcygpLA0KICAgICAgICAgICAgICAgICAgICAgICAgYm94KA0KICAgICAgICAgICAgICAgICAgICAgICAgICB3aWR0aCA9IDEyLCBzdGF0dXMgPSAiaW5mbyIsIHNvbGlkSGVhZGVyID0gVFJVRSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSAiU3RlcCAyOiBEaXNjb3ZlciBtb3ZpZXMgeW91IG1pZ2h0IGxpa2UiLA0KICAgICAgICAgICAgICAgICAgICAgICAgICBicigpLA0KICAgICAgICAgICAgICAgICAgICAgICAgICB3aXRoQnVzeUluZGljYXRvclVJKA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFjdGlvbkJ1dHRvbigiYnRuR2VucmUiLCAiQ2xpY2sgaGVyZSB0byBnZXQgeW91ciByZWNvbW1lbmRhdGlvbnMiLCBjbGFzcyA9ICJidG4td2FybmluZyIpDQogICAgICAgICAgICAgICAgICAgICAgICAgICksDQogICAgICAgICAgICAgICAgICAgICAgICAgIGJyKCksDQogICAgICAgICAgICAgICAgICAgICAgICAgIHRhYmxlT3V0cHV0KCJyZXN1bHRzX2J5X2dlbnJlIikNCiAgICAgICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgICAgICksDQogICAgICAgICAgICAgICAgICAgIHRhYkl0ZW0oDQogICAgICAgICAgICAgICAgICAgICAgdGFiTmFtZSA9ICJyYXRpbmciLA0KICAgICAgICAgICAgICAgICAgICAgIGZsdWlkUm93KA0KICAgICAgICAgICAgICAgICAgICAgICAgYm94KHdpZHRoID0gMTIsIHRpdGxlID0gIlN0ZXAgMTogUmF0ZSBhcyBtYW55IG1vdmllcyBhcyBwb3NzaWJsZSIsIHN0YXR1cyA9ICJpbmZvIiwgc29saWRIZWFkZXIgPSBUUlVFLCBjb2xsYXBzaWJsZSA9IFRSVUUsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgZGl2KGNsYXNzID0gInJhdGVpdGVtcyIsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVpT3V0cHV0KCdyYXRpbmdzX2Jvb2tfZ3JpZCcpDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgICAgICAgICksDQogICAgICAgICAgICAgICAgICAgICAgZmx1aWRSb3coDQogICAgICAgICAgICAgICAgICAgICAgICB1c2VTaGlueWpzKCksDQogICAgICAgICAgICAgICAgICAgICAgICBib3goDQogICAgICAgICAgICAgICAgICAgICAgICAgIHdpZHRoID0gMTIsIHN0YXR1cyA9ICJpbmZvIiwgc29saWRIZWFkZXIgPSBUUlVFLA0KICAgICAgICAgICAgICAgICAgICAgICAgICB0aXRsZSA9ICJTdGVwIDI6IERpc2NvdmVyIG1vdmllcyB5b3UgbWlnaHQgbGlrZSIsDQogICAgICAgICAgICAgICAgICAgICAgICAgIGJyKCksDQogICAgICAgICAgICAgICAgICAgICAgICAgIHdpdGhCdXN5SW5kaWNhdG9yVUkoDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYWN0aW9uQnV0dG9uKCJidG5SYXRpbmciLCAiQ2xpY2sgaGVyZSB0byBnZXQgeW91ciByZWNvbW1lbmRhdGlvbnMiLCBjbGFzcyA9ICJidG4td2FybmluZyIpDQogICAgICAgICAgICAgICAgICAgICAgICAgICksDQogICAgICAgICAgICAgICAgICAgICAgICAgIGJyKCksDQogICAgICAgICAgICAgICAgICAgICAgICAgIHRhYmxlT3V0cHV0KCJyZXN1bHRzIikNCiAgICAgICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgICAgKQ0KICAgICkNCiAgKQ0KDQpzZXJ2ZXIgPSBmdW5jdGlvbihpbnB1dCwgb3V0cHV0LCBzZXNzaW9uKSB7DQogIGxvYWQoIlN5c3RlbTEucmRhIikgDQogIGxvYWQoIlN5c3RlbTIucmRhIikNCiAgbG9hZCgibW92aWVJZHMucmRhIikNCiAgT1BUSU1BTF9OID0gMTANCiAgQ0ZfUEFSQU1FVEVSU0AgPSBsaXN0KGs9NTAwLCBtZXRob2Q9InBlYXJzb24iLCBub3JtYWxpemU9ImNlbnRlciIpDQogIHJhdGluZ3MgPSByZWFkLmNzdihTeXN0ZW0uZmlsZSgncmF0aW5ncy5kYXQnKSwgc2VwID0gJzonLCBjb2xDbGFzc2VzID0gYygnaW50ZWdlcicsICdOVUxMJyksIGhlYWRlciA9IEZBTFNFKQ0KICBjb2xuYW1lcyhyYXRpbmdzKSA9IGMoJ1VzZXJJRCcsICdNb3ZpZUlEJywgJ1JhdGluZycsICdUaW1lc3RhbXAnKQ0KICBzaGlueUFwcCh1aSA9IHVpLCBzZXJ2ZXIgPSBzZXJ2ZXIpDQp9
+# Relied on:
+#   https://github.com/alvin-yang68/Movie-Recommender
+#   https://github.com/stefanwilhelm/ShinyRatingInput
+  
+
+# install.packages("devtools")
+library(devtools)
+# devtools::install_github("stefanwilhelm/ShinyRatingInput")
+
+library(shiny)
+library(shinydashboard)
+library(recommenderlab)
+library(data.table)
+library(ShinyRatingInput)
+library(shinyjs)
+
+source('functions/helpers.R')
+
+################
+## ui
+################
+
+ui = dashboardPage(
+    skin = "blue",
+    dashboardHeader(title = "Movie Recommender"),
+    dashboardSidebar(
+      sidebarMenu(
+        # Setting id makes input$tabs give the tabName of currently-selected tab
+        id = "tabs",
+        menuItem("By Genre", tabName = "genre", icon = icon("dashboard")),
+        menuItem("By Rating", icon = icon("dashboard"), tabName = "rating")
+      )
+    ),
+    dashboardBody(includeCSS("css/movies.css"),
+                  tabItems(
+                    tabItem(
+                      tabName = "genre",
+                      fluidRow(
+                        box(width = 12, title = "Step 1: Select Your Favorite Genre", status = "info", solidHeader = TRUE, collapsible = TRUE,
+                            div(class = "genreitems",
+                                uiOutput('genres_dropdown')
+                            )
+                        )
+                      ),
+                      fluidRow(
+                        useShinyjs(),
+                        box(
+                          width = 12, status = "info", solidHeader = TRUE,
+                          title = "Step 2: Discover movies you might like",
+                          br(),
+                          withBusyIndicatorUI(
+                            actionButton("btnGenre", "Click here to get your recommendations", class = "btn-warning")
+                          ),
+                          br(),
+                          tableOutput("results_by_genre")
+                        )
+                      )
+                    ),
+                    tabItem(
+                      tabName = "rating",
+                      fluidRow(
+                        box(width = 12, title = "Step 1: Rate as many movies as possible", status = "info", solidHeader = TRUE, collapsible = TRUE,
+                            div(class = "rateitems",
+                                uiOutput('ratings_book_grid')
+                            )
+                        )
+                      ),
+                      fluidRow(
+                        useShinyjs(),
+                        box(
+                          width = 12, status = "info", solidHeader = TRUE,
+                          title = "Step 2: Discover movies you might like",
+                          br(),
+                          withBusyIndicatorUI(
+                            actionButton("btnRating", "Click here to get your recommendations", class = "btn-warning")
+                          ),
+                          br(),
+                          tableOutput("results")
+                        )
+                      )
+                    )
+                  )
+    )
+  )
+
+# END ui
+
+#########################
+# server
+# #########################  
+
+
+load("System1.rda") 
+load("System2.rda")
+load("movieIds.rda")
+
+OPTIMAL_N = 10
+CF_PARAMETERS = list(k=500, method="pearson", normalize="center")
+library(dplyr)
+
+ratings = read.csv('ratings.dat', 
+                   sep = ':',
+                   colClasses = c('integer', 'NULL'), 
+                   header = FALSE)
+colnames(ratings) = c('UserID', 'MovieID', 'Rating', 'Timestamp')
+
+get_user_ratings = function(value_list) {
+  dat = data.table(MovieID = sapply(strsplit(names(value_list), "_"), 
+                                    function(x) ifelse(length(x) > 1, x[[2]], NA)),
+                   Rating = unlist(as.character(value_list)))
+  dat = dat[!is.null(Rating) & !is.na(MovieID)]
+  dat[Rating == " ", Rating := 0]
+  dat[, ':=' (MovieID = as.numeric(MovieID), Rating = as.numeric(Rating))]
+  dat = dat[Rating > 0]
+}
+
+# System 1
+
+# extract year
+
+get_system1_recommendations_MovieID = function(top_n_to_return, genre) {
+  best_movies = get_top_N_movies_data_by_genre(top_n_to_return, genre)
+  return (best_movies$MovieID)
+}
+
+get_top_N_movies_data_by_genre = function(top_n_to_return, genre) {
+  full_movies_data_by_genre = get_full_movies_data_by_genre(genre);
+  ret = full_movies_data_by_genre %>%
+    mutate(final_rank = as.double(ave_ratings_rank + ave_ratings_timestamp_rank + num_ratings_rank)) %>%
+    top_n(top_n_to_return, -((final_rank))) %>%
+    select('MovieID', 'Title', 'final_rank', 'ave_ratings_rank', 'ave_ratings_timestamp_rank', 'num_ratings_rank') %>%
+    arrange(desc(-(final_rank)))
+  
+  return(ret);
+}
+
+get_full_movies_data_by_genre = function(genre_name) {
+  matching_movie_idxs_for_this_genre = genre_matrix[,genre_name] == 1
+  movies_for_this_genre = movies[matching_movie_idxs_for_this_genre,]
+  ratings_by_movie_data = ratings %>% 
+    group_by(MovieID) %>% 
+    summarize(
+      num_ratings = n(), 
+      ave_ratings = round(mean(Rating), dig=4),
+      ave_ratings_timestamp = round(mean(Timestamp), dig=4),
+    );
+  ret = movies_for_this_genre %>%
+    left_join(ratings_by_movie_data, by = 'MovieID') %>%
+    replace(is.na(.), 0) %>% 
+    mutate(ave_ratings_rank = dense_rank(desc(ave_ratings))) %>% 
+    mutate(num_ratings_rank = dense_rank(desc(num_ratings))) %>% 
+    mutate(ave_ratings_timestamp_rank = dense_rank(desc(ave_ratings_timestamp))) %>%
+    arrange(desc(ave_ratings), desc(num_ratings), desc(ave_ratings_timestamp))
+  return(ret);
+}
+
+
+# System 2
+predict_CF = function(active_user) {
+  tmp = matrix(data=NA, 1, length(movieIDs))
+  colnames(tmp) = movieIDs
+  tmp[1, active_user$MovieID] = active_user$Rating
+  r.pred = predict(r.model, as(tmp, "realRatingMatrix"), OPTIMAL_N)
+  return(as(r.pred, "list"))
+}
+
+
+# read in data
+myurl = "https://liangfgithub.github.io/MovieData/"
+movies = readLines(paste0(myurl, 'movies.dat?raw=true'))
+movies = strsplit(movies, split = "::", fixed = TRUE, useBytes = TRUE)
+movies = matrix(unlist(movies), ncol = 3, byrow = TRUE)
+movies = data.frame(movies, stringsAsFactors = FALSE)
+colnames(movies) = c('MovieID', 'Title', 'Genres')
+movies$MovieID = as.integer(movies$MovieID)
+movies$Title = iconv(movies$Title, "latin1", "UTF-8")
+
+# Get unique movie genres for dropdown
+unique_genres = c()
+for (unsplit_genres in movies$Genres) {
+  split_genres = strsplit(unsplit_genres[1], "|", fixed = TRUE)
+  # Not sure why split_genres returns a list of list instead of a single list
+  for (genresArr in split_genres) {
+    for (eachGenre in genresArr) {
+      if (!(eachGenre %in% unique_genres)) {
+        unique_genres = append(unique_genres, eachGenre)
+      } 
+    }
+  }
+}
+
+small_image_url = "https://liangfgithub.github.io/MovieImages/"
+movies$image_url = sapply(movies$MovieID, 
+                          function(x) paste0(small_image_url, x, '.jpg?raw=true'))
+
+server = function(input, output, session) {
+  # show the movies to be rated
+  
+  ####### OUTPUT #########
+  
+  output$ratings_book_grid <- renderUI({
+    num_rows <- 20
+    num_movies <- 6 # movies per row
+    lapply(1:num_rows, function(i) {
+      list(fluidRow(lapply(1:num_movies, function(j) {
+        list(box(width = 2,
+                 div(style = "text-align:center", img(src = movies$image_url[(i - 1) * num_movies + j], height = 150)),
+                 #div(style = "text-align:center; color: #999999; font-size: 80%", movies$authors[(i - 1) * num_movies + j]),
+                 div(style = "text-align:center", strong(movies$Title[(i - 1) * num_movies + j])),
+                 div(style = "text-align:center; font-size: 150%; color: #f0ad4e;", ratingInput(paste0("select_", movies$MovieID[(i - 1) * num_movies + j]), label = "", dataStop = 5)))) #00c0ef
+                 # div(style = "text-align:center; font-size: 150%; color: #f0ad4e;", ))) #00c0ef
+      })))
+    })
+  })
+  outputOptions(output, "ratings_book_grid", suspendWhenHidden = FALSE)  
+  
+  # show genre dropdown
+  output$genres_dropdown <- renderUI({
+    selectInput("genreDropdown", "Genre:", as.list(unique_genres))
+  })
+  
+  #Hide ratings container
+  transition_to_loading_state <- function() {
+    useShinyjs()
+    jsCode <- "document.querySelector('[data-widget=collapse]').click();"
+    runjs(jsCode)
+  }
+  
+  ##### INPUT #########
+  
+  df_genre <- eventReactive(input$btnGenre, {
+    withBusyIndicatorServer("btnGenre", {
+      transition_to_loading_state()
+      value_list = reactiveValuesToList(input)
+      selected_genre = value_list$genreDropdown
+      top_genre_movies = get_top_N_movies_data_by_genre(OPTIMAL_N, selected_genre)
+      user_results = (1:10)/10
+      recom_genre_results <- data.table(Rank = 1:10, 
+                                        MovieID = top_genre_movies$MovieID, 
+                                        Title = top_genre_movies$Title, 
+                                        Predicted_rating =  user_results)
+    })
+  })
+  
+  # Calculate recommendations when the sbumbutton is clicked
+  df <- eventReactive(input$btnRating, {
+    withBusyIndicatorServer("btnRating", { # showing the busy indicator
+      transition_to_loading_state()
+      
+      # get the user's rating data
+      value_list <- reactiveValuesToList(input)
+      user_ratings <- get_user_ratings(value_list)
+
+      #TODO:  Currently returning first 10 movies as recommendation.  Plug in CF algo here.
+      user_results = (1:10)/10
+      user_predicted_ids = predict_CF(user_ratings) # 
+      user_predicted_ids = lapply(user_predicted_ids, function(x) substring(x,2))
+      user_predicted_ids = as.numeric(unlist(user_predicted_ids))
+    }) # still busy
+    
+  }) # clicked on button
+  
+  output$results_by_genre <- renderUI({
+    num_rows <- 2
+    num_movies <- 5
+    recom_result = df_genre()
+    lapply(1:num_rows, function(i) {
+      list(fluidRow(lapply(1:num_movies, function(j) {
+        movie_idx = i * j
+        movie_id = recom_result$MovieID[movie_idx]
+        movie_title = recom_result$Title[movie_idx]
+        rec_movie = movies[movies$MovieID == movie_id,]
+        box(width = 2, status = "success", solidHeader = TRUE, title = paste0("Rank ", (i - 1) * num_movies + j),
+            div(style = "text-align:center", 
+                a(img(src = rec_movie$image_url, height = 150))
+            ),
+            div(style="text-align:center; font-size: 100%", 
+                strong(movie_title)
+            )
+            
+        )        
+      }))) # columns
+    }) # rows
+  })
+  
+  # display the recommendations
+  output$results <- renderUI({
+    num_rows <- 2
+    num_movies <- 5
+    recom_movie_ids <- df()
+    
+    lapply(1:num_rows, function(i) {
+      list(fluidRow(lapply(1:num_movies, function(j) {
+        movie_idx = i * j
+        movie_id = recom_movie_ids[movie_idx]
+        rec_movie = movies[movies$MovieID == movie_id,]
+        box(width = 2, status = "success", solidHeader = TRUE, title = paste0("Rank ", (i - 1) * num_movies + j),
+            div(style = "text-align:center", 
+                a(img(src = rec_movie$image_url, height = 150))
+            ),
+            div(style="text-align:center; font-size: 100%", 
+                strong(rec_movie$Title)
+            )
+            
+        )         
+      }))) # columns
+    }) # rows
+    
+  }) # renderUI function
+  
+} # server function
+
+shinyApp(ui = ui, server = server)
