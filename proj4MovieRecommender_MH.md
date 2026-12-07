@@ -1,6 +1,6 @@
 # Project 4: Movie Recommendation
 
-#### Mohammad Hassanpour MH57
+#### Mohammad Hassanpour MH57 (team project; Mohammad built the R Shiny app)
 
 #### 2022-12-03
 

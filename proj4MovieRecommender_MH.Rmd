@@ -1,7 +1,7 @@
 
 ---
 title: "Project 4: Movie Recommendation"
-author: "Mohammad Hassanpour MH57"
+author: "Mohammad Hassanpour MH57 (team project; Mohammad built the R Shiny app)"
 date: "2022-12-03"
 output: html_document
 ---
