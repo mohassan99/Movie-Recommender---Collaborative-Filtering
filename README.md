@@ -1,7 +1,6 @@
-# PSL Project 4 — Movie Recommendation System
+# Movie Recommendation System
 
-**Term:** Fall 2022  
-**Author:** Mohammad Hassanpour (`mohassan99`)
+**Fall 2022** · Mohammad Hassanpour ([@mohassan99](https://github.com/mohassan99))
 
 ---
 
@@ -9,8 +8,8 @@
 
 Built a personalized movie recommendation engine using the **MovieLens 1M dataset** (~1 million ratings from 6,040 users across 3,706 movies). The system implements two independent recommendation approaches:
 
-1. **Genre-Based Recommendations** — Two cold-start schemes: *Highly Rated* (Bayesian-adjusted average rating) and *Trending* (recency-weighted popularity surge)
-2. **Collaborative Filtering** — User-Based (UBCF) and Item-Based (IBCF) using cosine similarity with the `recommenderlab` package; predictions verified to match reference output within < 1e-6
+1. **Genre-Based Recommendations** — for users with no rating history, the top movies in a chosen genre
+2. **Collaborative Filtering** — user-based (UBCF) and item-based (IBCF) collaborative filtering written by hand and checked against the `recommenderlab` package
 
 ---
 
@@ -32,21 +31,21 @@ The app supports both recommendation paths:
 
 ## Rendered Notebook
 
-**[View full analysis →](https://mohassan99.github.io/PSL-Project-4-Movie-Recommender/proj4MovieRecommender_MH.html)**
+**[View full analysis →](proj4MovieRecommender_MH.html)** (download and open in a browser) · [Markdown version](proj4MovieRecommender_MH.md)
 
 ---
 
 ## Repository Structure
 
 ```
-├── proj4MovieRecommender.Rmd         # Base project notebook
-├── proj4MovieRecommender_MH.Rmd     # Mohammad's extended analysis
-├── proj4MovieRecommender_MH.html    # Rendered HTML notebook
+├── proj4MovieRecommender_MH.Rmd     # Analysis notebook (source)
+├── proj4MovieRecommender_MH.html    # Rendered notebook
+├── proj4MovieRecommender_MH.md      # Rendered notebook (Markdown)
 ├── movieRec/
 │   ├── ReadMe.txt                   # Shiny app instructions
 │   ├── app.R                        # Main Shiny application
 │   └── functions/
-│       └── helpers.R                # Similarity & recommendation helpers
+│       └── helpers.R                # Shiny UI helpers
 ├── assets/
 │   ├── screenshot_genre_input.png
 │   ├── screenshot_genre_output.png
@@ -60,13 +59,13 @@ The app supports both recommendation paths:
 ## Methods
 
 ### Genre-Based (Cold Start)
-- **Highly Rated:** Bayesian shrinkage toward global mean (minimum vote threshold) to avoid small-sample inflation
-- **Trending:** Exponential recency weighting on rating timestamps to surface recently popular films
+- **Notebook:** proposes two schemes, *Highly Rated* (average rating × min(number of ratings, 100), so thinly rated films can't top the list) and *Trending* (ratings in the last complete month ÷ ratings the month before).
+- **Shiny app:** ranks movies in the chosen genre by the sum of three ranks: average rating, number of ratings, and average rating date (newer ranks higher).
 
 ### Collaborative Filtering
-- **UBCF:** Cosine similarity across the user-item rating matrix; top-N neighbors used to predict unseen ratings
-- **IBCF:** Item-item cosine similarity on normalized ratings; model-based approach for scalable inference
-- Validation: predictions matched reference implementation output with difference < 1e-6
+- **UBCF (by hand):** cosine similarity between the test user and training users on co-rated movies, mapped to [0, 1], centered ratings, prediction from the 20 nearest neighbors weighted by similarity. Matches `recommenderlab` exactly on the same NA set, with a maximum difference of 5 × 10⁻⁷.
+- **IBCF (by hand):** item-item cosine similarity, 30 nearest items, centered ratings. Close to but not identical with `recommenderlab` (4 NA mismatches; non-NA predictions differ beyond 10⁻⁶).
+- **Shiny app:** a pre-trained `recommenderlab` model, loaded from `System2.rda`, returns the top 10 movies for the user's ratings. The `.rda` model files and rating data are not in this repo, so the app runs only from the live link.
 
 ---
 
