@@ -1,6 +1,6 @@
 # Movie Recommendation System
 
-**Fall 2022 · Team project.** Mohammad Hassanpour ([@mohassan99](https://github.com/mohassan99)) built the R Shiny app.
+**Fall 2022** · Mohammad Hassanpour ([@mohassan99](https://github.com/mohassan99))
 
 ---
 
