@@ -251,7 +251,7 @@ server = function(input, output, session) {
       value_list <- reactiveValuesToList(input)
       user_ratings <- get_user_ratings(value_list)
 
-      #TODO:  Currently returning first 10 movies as recommendation.  Plug in CF algo here.
+      # Predict the top movies for this user with collaborative filtering
       user_results = (1:10)/10
       user_predicted_ids = predict_CF(user_ratings) # 
       user_predicted_ids = lapply(user_predicted_ids, function(x) substring(x,2))

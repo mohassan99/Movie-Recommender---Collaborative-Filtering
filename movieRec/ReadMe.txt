@@ -1,1 +1,2 @@
-VW56aXAgZmlsZSB0byBhIGRpcmVjdG9yeS4gQ2hhbmdlIHlvdXIgUiBvciBSU3R1ZGlpbyB3b3Jrc3BhY2UgdG8gdGhhdCBkaXJlY3RvcnkgYW5kIHJ1biAncnVuQXBwKCIuIikuDQpTb21lIGluc3RhbGxhdGlvbnMgYXJlIGluY2x1ZGVkIGluIEFwcC5SLCBpbmNsdWRpbmcgU2hpbnlSYXRpbmdJbnB1dCBmcm9tIGdpdGh1YiBhbmQgZGV2dG9vbHMuDQo=
+Unzip file to a directory. Change your R or RStudiio workspace to that directory and run 'runApp(".").
+Some installations are included in App.R, including ShinyRatingInput from github and devtools.
